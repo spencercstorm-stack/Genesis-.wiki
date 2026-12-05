@@ -1,0 +1,109 @@
+Ages
+====
+
+Ages are the backbone of Genesis. Each age is a special advancement that keeps an item, block or dimension locked until
+you complete it. Open the Ages screen to see them all, grouped into rows by category.
+
+Genesis Hearts+ changes how **Tools** ages are earned, adds **Netherite** to Tools and Armor, and adds two new
+categories: **Vitality** and **Storage**. Categories it doesn't touch are listed here too, so everything is in one place.
+
+Armor Category
+--------------
+
+| Age | Requirements | Unlocks |
+|---|---|---|
+| Leather | Starting age, unlocked when you join | N/A |
+| Copper | Reach 25 XP levels | Copper Armor |
+| Iron | Complete a [Trial Spawner](https://minecraft.wiki/w/Trial_Spawner) while wearing at least one piece of copper armor | Iron Armor |
+| Diamond | Complete an [Ominous Trial Spawner](https://minecraft.wiki/w/Trial_Spawner#Ominous) while wearing at least one piece of iron armor | Diamond Armor |
+| **Netherite** *(new)* | Kill a [Piglin Brute](https://minecraft.wiki/w/Piglin_Brute) while wearing a **full set** of diamond armor | Netherite Armor |
+
+Tools Category
+--------------
+
+> **Changed:** in Genesis you advance by breaking a tool of the previous tier. In Genesis Hearts+ you earn each age by
+> really using the tier you have.
+
+Every Tools age (after Wood) needs **all three** of these:
+
+1. **Mine** blocks with a tool of the previous tier. The tool has to be the right one for the block (a pickaxe on stone,
+   an axe on wood, a shovel on dirt...). Blocks that break instantly, like grass or torches, don't count.
+2. **Kill** hostile mobs with a sword, axe or spear of the previous tier.
+3. **Collect** the new tier's raw material by picking it up yourself. Items you already picked up before installing the
+   mod count too.
+
+| Age | Use these tools | Blocks mined | Hostile mobs killed | Collect | Unlocks |
+|---|---|---|---|---|---|
+| Wood | | | | | Starting age |
+| Stone | Wooden | 150 | 10 | 64 Cobblestone | Stone Tools |
+| Copper | Stone | 400 | 25 | 32 Raw Copper | Copper Tools |
+| Iron | Copper | 1,000 | 50 | 32 Raw Iron | Iron and Gold Tools |
+| Diamond | Iron | 2,500 | 100 | 12 Raw Diamonds | Diamond Tools |
+| **Netherite** *(new)* | Diamond | 5,000 | 150 | 4 Raw Netherite | Netherite Tools and Spear |
+
+Your progress shows on the action bar every 25%, and the guide's **Tool Ages** tab shows exact counts (see
+[In-Game Guide](In-Game-Guide)).
+
+Proficiency Category
+--------------------
+
+*Unchanged from Genesis.*
+
+| Age | Requirements | Unlocks |
+|---|---|---|
+| Adventure | Starting age, unlocked when you join | N/A |
+| Combat | Kill 25 hostile mobs | Extra sword and axe damage |
+| Smelting | Reach 20 XP levels | Furnace, Blast Furnace and Smoker |
+| Arcane | Enchant an item at an Enchanting Table | The Nether |
+
+Story Category
+--------------
+
+*Unchanged from Genesis.*
+
+| Age | Requirements | Unlocks |
+|---|---|---|
+| Survival | Starting age, unlocked when you join | N/A |
+| War | Win a [Raid](https://minecraft.wiki/w/Raid) | Clay Shield Cast |
+| Ocean | Clear an [Ocean Monument](https://minecraft.wiki/w/Ocean_Monument) | Trident |
+| Sculk | Open a chest in an [Ancient City](https://minecraft.wiki/w/Ancient_City) | Clay Anvil Cast |
+| Wither | Kill the Wither | Enchanted Golden Apples |
+| End | Complete every other Story age | The End |
+
+Vitality Category *(new)*
+-------------------------
+
+Vitality ages raise your maximum hearts. Each one needs the matching Genesis age, the Vitality age before it, and eating
+that tier's Heart Vessel. Full details are on [Hearts and Vitality](Hearts-and-Vitality).
+
+| Age | Needs this age first | Vessel made from | Max hearts |
+|---|---|---|---|
+| *(start)* | | | 5 |
+| Burnished | Copper Tools | Copper Sparks | 10 |
+| Kindled | Iron Tools | Vital Shards | 15 |
+| Gemmed | Diamond Tools | Heart Gems | 20 |
+| Blazing | Wither | Blaze Souls | 25 |
+| Echoing | End | Warden Souls | 30 |
+
+Storage Category *(new)*
+------------------------
+
+Storage ages decide which backpack you're allowed to wear. They unlock on their own. See [Backpacks](Backpacks).
+
+| Age | Requirements | Lets you wear |
+|---|---|---|
+| Pouch | Pick up leather | Leather Pouch (9 slots) |
+| Satchel | Copper Tools age | Satchel (18 slots) |
+| Backpack | Iron Tools age | Backpack (27 slots) |
+| Explorer | Diamond Tools age | Explorer's Pack (36 slots) |
+| Voidpack | Get a Netherite Ingot | Voidpack (54 slots) |
+
+Order & Frames
+--------------
+
+Some ages have to be done in order. The frame around an age's icon tells you which:
+
+* A **regular** frame means the age can be completed at any time.
+* A **special** frame means every earlier age in that row must be done first.
+
+Tools, Armor and Vitality ages always go in order. You can't skip a tier.

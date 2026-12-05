@@ -1,0 +1,95 @@
+Items
+=====
+
+New in Genesis Hearts+
+----------------------
+
+### Rare drops
+
+The materials for Heart Vessels and Heart Crystals. See [Hearts and Vitality](Hearts-and-Vitality).
+
+| Item | Where it comes from |
+|---|---|
+| Copper Spark | 4% from mining Copper Ore (not with Silk Touch) |
+| Vital Shard | 4% from mining Iron Ore (not with Silk Touch) |
+| Heart Gem | 8% from mining Diamond Ore (not with Silk Touch) |
+| Blaze Soul | 5% from killing a Blaze |
+| Warden Soul | 5-8 from every Warden you kill |
+
+### Heart Vessels
+
+Eat one to unlock its Vitality age and raise your max hearts. Stack to 16.
+
+| Vessel | Max hearts | Needs |
+|---|---|---|
+| Burnished Heart Vessel | 10 | Copper Tools |
+| Kindled Heart Vessel | 15 | Iron Tools, Burnished |
+| Gemmed Heart Vessel | 20 | Diamond Tools, Kindled |
+| Blazing Heart Vessel | 25 | Wither, Gemmed |
+| Echoing Heart Vessel | 30 | End, Blazing |
+
+### Heart Crystals
+
+Eat one to repair a cracked heart in its range. Stack to 16.
+
+| Crystal | Repairs hearts |
+|---|---|
+| Burnished Heart Crystal | 6-10 |
+| Kindled Heart Crystal | 11-15 |
+| Gemmed Heart Crystal | 16-20 |
+| Blazing Heart Crystal | 21-25 |
+| Echoing Heart Crystal | 26-30 |
+
+Recipes for both are on [Hearts and Vitality](Hearts-and-Vitality#heart-vessel-recipes).
+
+### Backpacks
+
+Leather Pouch, Satchel, Backpack, Explorer's Pack and Voidpack. See [Backpacks](Backpacks).
+
+From Genesis
+------------
+
+### Flints
+
+Crafted from 2 Flint. Toss 4 Sticks on the ground and use the Flints on them (or on the block they're lying on) to spark
+a [campfire](Campfires). It works half the time, and always on the Flints' last use. Flints also relight an unlit
+campfire.
+
+### Casts
+
+Tools, shields, anvils and totems are made in the [Assembly Table](Blocks#assembly-table) with a cooked cast.
+
+* Make a **Blank Clay Cast** by filling a crafting grid with clay balls, then add flint in the shape of the tool you want.
+* Cook the clay cast on a lit campfire. Only cooked casts fit in the Assembly Table, and each cast is used up after one
+  craft.
+* Tool casts can always be crafted. The **Shield** cast unlocks with the War age and the **Anvil** cast with the Sculk
+  age. The **Totem** cast can't be crafted at all.
+* Shield, Anvil and Totem casts can also be found as loot:
+
+| Where | Shield | Anvil | Totem |
+|---|---|---|---|
+| Ancient City | ✔ | ✔ | |
+| Bastion Remnant | ✔ | ✔ | ✔ |
+| Buried Treasure | ✔ | ✔ | |
+| Desert Pyramid (chests and archaeology) | ✔ | ✔ | ✔ |
+| Dungeon | ✔ | ✔ | |
+| Hero of the Village gift (Mason, Weaponsmith, Toolsmith) | ✔ | ✔ | ✔ |
+| Jungle Temple | ✔ | ✔ | ✔ |
+| Nether Fortress | ✔ | ✔ | ✔ |
+| Trail Ruins | ✔ | ✔ | ✔ |
+| Trial Chambers | ✔ | ✔ | ✔ |
+
+### Enchanted Honey Bottle
+
+Brewed from a Honey Bottle and a Glistering Melon Slice. Drinking it gives Regeneration II for 15 seconds (about 6
+hearts), fills the same hunger as a Honey Bottle, and cures poison and wither.
+
+### Raw ores
+
+Every vanilla ore, including Ancient Debris and diamonds, drops a raw item that has to be smelted. Fortune works on
+Ancient Debris. Raw Diamonds and Raw Netherite are also what the Diamond and Netherite [Tools ages](Ages#tools-category)
+ask you to collect.
+
+### Deep Dark Explorer Map
+
+Sold by Journeyman Cartographers. Leads to an Ancient City.
