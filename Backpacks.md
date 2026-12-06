@@ -20,14 +20,20 @@ The Voidpack is fire-resistant, like netherite gear.
 Wearing a backpack
 ------------------
 
-| Empty backpack slot | Wearing a backpack |
-|---|---|
-| <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/inventory_backpack_slot.png" width="340" alt="The backpack slot in the inventory"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/inventory_backpack_worn.png" width="340" alt="A backpack in the backpack slot"> |
+The backpack slot sits between your armor and the offhand slot:
+
+<img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/inventory_backpack_slot.png" width="340" alt="The backpack slot in the inventory">
 
 * Put a backpack in the backpack slot, or right-click while holding it, to wear it.
 * A backpack can only come off when it's **empty**.
 * Backpacks and shulker boxes can't go inside a backpack.
 * If you die, your worn backpack drops like the rest of your items (unless Keep Inventory is on).
+
+Your worn backpack shows on your back, so other players can see which one you have. It hides your cape while you wear it, and it doesn't show if you're wearing an elytra.
+
+| Leather Pouch | Satchel | Backpack | Explorer's Pack | Voidpack |
+|---|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/worn_pouch.png" width="160" alt="Wearing a Leather Pouch"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/worn_satchel.png" width="160" alt="Wearing a Satchel"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/worn_backpack.png" width="160" alt="Wearing a Backpack"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/worn_explorer.png" width="160" alt="Wearing an Explorer's Pack"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/worn_voidpack.png" width="160" alt="Wearing a Voidpack"> |
 
 Using it
 --------
