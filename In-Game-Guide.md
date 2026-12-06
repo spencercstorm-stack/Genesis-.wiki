@@ -1,7 +1,8 @@
-In-Game Guide
-=============
+In-Game Progress Screen
+=======================
 
-Genesis Hearts+ has a built-in guide so you rarely need this wiki while playing.
+Genesis Hearts+ has a small in-game screen for the things that change as you play. Everything else is explained here on
+the wiki.
 
 Opening it
 ----------
@@ -14,23 +15,17 @@ Tabs
 
 | Tab | What's in it |
 |---|---|
-| Overview | How the heart system works, in one page |
-| My Hearts | Your working and cracked hearts, Vitality ages unlocked, and what to do next |
-| Burnished, Kindled, Gemmed, Blazing, Echoing | Each Vitality tier: what it needs, where its drop comes from, and its vessel and crystal recipes |
-| Death & Repair | How hearts crack and which crystal repairs which hearts |
-| Genesis Basics | A quick reminder of how Genesis works: healing, sleeping, campfires, flints, the Assembly Table |
-| Backpacks | Storage ages, using the panel, and upgrade recipes |
-| Tool Ages | Live progress toward your next Tools age (blocks mined, kills, materials collected) |
+| My Hearts | Working and cracked hearts, Vitality ages unlocked, and what to do next |
+| Tool Ages | Live progress toward each Tools age: blocks mined, hostile mobs killed and materials collected |
+| Arcane Codex | Your Arcane Points, every enchantment you've learned and its level, research progress, and how many are left to find. See [Enchanting](Enchanting) |
 
-* A green **✔** on a tab means you've finished that tier.
-* A **lock** means you haven't reached it yet. Its contents stay hidden (shown as `???`) until you unlock the tier before
-  it, so there are no spoilers.
+The **Wiki** button at the top opens this wiki in your browser.
 
 Font
 ----
 
-The guide has a **Font** button that switches between the Minecraft font and a cleaner, easier-to-read font (Inter).
-Your choice is remembered.
+The **Font** button switches between the Minecraft font and a cleaner, easier-to-read font (Inter). Your choice is
+remembered.
 
 `/hearts`
 ---------
@@ -40,6 +35,6 @@ Type `/hearts` to see your heart status in chat.
 For mod and pack makers
 -----------------------
 
-Guide tabs are data-driven JSON files, so they can be changed or added with a resource pack. See
+Tabs are data-driven JSON files, so a resource pack can change them or add more. See
 [GUIDE_FORMAT.md](https://github.com/spencercstorm-stack/Genesis-/blob/backpacks/GUIDE_FORMAT.md) in the source
 repository.

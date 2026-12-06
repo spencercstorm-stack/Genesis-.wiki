@@ -18,7 +18,8 @@ The materials for Heart Vessels and Heart Crystals. See [Hearts and Vitality](He
 
 ### Heart Vessels
 
-Eat one to unlock its Vitality age and raise your max hearts. Stack to 16.
+Drink one to unlock its Vitality age and raise your max hearts. They're glass bottles filled with the tier's colour.
+Stack to 16.
 
 | Vessel | Max hearts | Needs |
 |---|---|---|
@@ -30,9 +31,9 @@ Eat one to unlock its Vitality age and raise your max hearts. Stack to 16.
 
 ### Heart Crystals
 
-Eat one to repair a cracked heart in its range. Stack to 16.
+Use one (a single right-click starts a short ritual) to fill or repair a heart in its range. Stack to 16.
 
-| Crystal | Repairs hearts |
+| Crystal | Fills and repairs hearts |
 |---|---|
 | Burnished Heart Crystal | 6-10 |
 | Kindled Heart Crystal | 11-15 |

@@ -41,8 +41,8 @@ Every Tools age (after Wood) needs **all three** of these:
 | Diamond | Iron | 2,500 | 100 | 12 Raw Diamonds | Diamond Tools |
 | **Netherite** *(new)* | Diamond | 5,000 | 150 | 4 Raw Netherite | Netherite Tools and Spear |
 
-Your progress shows on the action bar every 25%, and the guide's **Tool Ages** tab shows exact counts (see
-[In-Game Guide](In-Game-Guide)).
+Your progress shows on the action bar every 25%, and the **Tool Ages** tab of the progress screen (press **G**) shows exact counts (see
+[Progress Screen](In-Game-Guide)).
 
 Proficiency Category
 --------------------
@@ -54,7 +54,7 @@ Proficiency Category
 | Adventure | Starting age, unlocked when you join | N/A |
 | Combat | Kill 25 hostile mobs | Extra sword and axe damage |
 | Smelting | Reach 20 XP levels | Furnace, Blast Furnace and Smoker |
-| Arcane | Enchant an item at an Enchanting Table | The Nether |
+| Arcane | Enchant an item at an Enchanting Table (see [Enchanting](Enchanting)) | The Nether |
 
 Story Category
 --------------
@@ -73,7 +73,7 @@ Story Category
 Vitality Category *(new)*
 -------------------------
 
-Vitality ages raise your maximum hearts. Each one needs the matching Genesis age, the Vitality age before it, and eating
+Vitality ages raise your maximum hearts. Each one needs the matching Genesis age, the Vitality age before it, and drinking
 that tier's Heart Vessel. Full details are on [Hearts and Vitality](Hearts-and-Vitality).
 
 | Age | Needs this age first | Vessel made from | Max hearts |

@@ -2,8 +2,11 @@ Hearts and Vitality
 ===================
 
 You start every world with only **5 hearts**. To survive the late game you raise your maximum to **10, 15, 20, 25 and
-finally 30 hearts** by unlocking the five **Vitality ages**. Dying doesn't take an age away, but it **cracks** a heart
-that you'll need to repair.
+finally 30 hearts** by unlocking the five **Vitality ages** and filling their hearts with **Heart Crystals**. Dying
+doesn't take an age away, but it **cracks** a heart that you'll need to repair.
+
+Each group of five hearts has its own colour in the health bar: the first 5 are vanilla red, then Burnished copper,
+Kindled pink, Gemmed aqua, Blazing gold and Echoing deep teal.
 
 Unlocking a Vitality age
 ------------------------
@@ -12,9 +15,13 @@ Each Vitality age needs three things:
 
 1. The matching **Genesis age** (for example Copper Tools for Burnished).
 2. The **Vitality age before it**.
-3. Eating that tier's **Heart Vessel**, crafted from a rare drop.
+3. Drinking that tier's **Heart Vessel**, crafted from a rare drop.
 
-If you eat a vessel before you meet the first two, nothing is used up and you'll get a message telling you what's missing.
+If you drink a vessel before you meet the first two, nothing is used up and you'll get a message telling you what's missing.
+
+A vessel **unlocks** five new hearts, but they start **empty**: they show as hollow hearts outlined in the age's colour,
+and you can't heal into them. Use one of that age's **Heart Crystals** to fill each one, so a whole age costs the vessel
+plus 5 crystals.
 
 | Vitality age | Needs | Rare drop | Where it drops | Max hearts |
 |---|---|---|---|---|
@@ -51,17 +58,21 @@ Burnished / Kindled / Gemmed / Blazing      Echoing
 Cracked hearts
 --------------
 
-When you die, your **highest working heart cracks**. A cracked heart shows grey with a crack in your health bar, and you
-can't heal into it until it's repaired.
+When you die, your **highest working heart cracks**. A cracked heart shows grey with a crack in your health bar, outlined
+in its age's colour so you can tell which crystal repairs it. You can't heal into it until it's repaired.
 
 * Your first **5 hearts never crack**, so you can't drop below the starting health.
 * You **never lose** a Vitality age.
 
-Repairing hearts with Heart Crystals
-------------------------------------
+Filling and repairing hearts with Heart Crystals
+------------------------------------------------
 
-Eat a **Heart Crystal** to repair one cracked heart. Each group of five hearts needs its own tier of crystal, and your
-**lowest** cracked heart is always repaired first.
+Use a **Heart Crystal** (right-click once, no need to hold) to fill one empty heart or repair one cracked heart. The
+crystal rises and spins in your hand for about 3 seconds while it chimes, then the heart fills. If the crystal can't be
+used (wrong tier, or nothing to fill or repair), nothing happens and it isn't used up. Switching away from the crystal
+during the ritual cancels it. Each group of five hearts needs its own tier
+of crystal. Your **lowest** missing heart is always done first, so cracked hearts are repaired before empty ones are
+filled.
 
 | Hearts | Crystal | Recipe |
 |---|---|---|
@@ -74,8 +85,8 @@ Eat a **Heart Crystal** to repair one cracked heart. Each group of five hearts n
 Checking your hearts
 --------------------
 
-* The guide's **My Hearts** tab shows working hearts, cracked hearts, how many Vitality ages you have, and what to do
-  next. Press **G** to open it.
+* The **My Hearts** tab of the [progress screen](In-Game-Guide) shows every group of hearts in its colour (full, cracked or empty), how many
+  crystals each group still needs, and what to do next. Press **G** to open it.
 * Type **`/hearts`** to see the same thing in chat.
 
 Existing worlds

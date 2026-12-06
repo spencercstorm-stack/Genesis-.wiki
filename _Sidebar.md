@@ -7,8 +7,9 @@
 
 **Features**
 * [Backpacks](Backpacks)
+* [Enchanting](Enchanting)
 * [Campfires](Campfires)
-* [In-Game Guide](In-Game-Guide)
+* [Progress Screen](In-Game-Guide)
 * [Tiredness](Tiredness)
 
 **Reference**
