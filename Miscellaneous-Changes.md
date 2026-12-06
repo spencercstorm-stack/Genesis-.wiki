@@ -24,6 +24,8 @@ Raw pork, beef and other raw meat give you Hunger. Cook it first. Raw fish is th
 
 Brew an Ominous Bottle from a Honey Bottle and a Fermented Spider Eye.
 
+<img width="128" alt="Ominous Bottle" src="https://github.com/user-attachments/assets/68939244-3a08-4230-aded-ba460028093e" /> <img width="352" alt="Brewing an Ominous Bottle" src="https://github.com/user-attachments/assets/1fc82c11-6bc1-4742-9d8b-c36ea189ef5f" />
+
 🗺️ Trial Explorer Maps
 ----------------------
 

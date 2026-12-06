@@ -7,6 +7,8 @@ you complete it. Open the Ages screen to see them all, grouped into rows by cate
 Genesis Hearts+ changes how **Tools** ages are earned, adds **Netherite** to Tools and Armor, and adds two new
 categories: **Vitality** and **Storage**. Categories it doesn't touch are listed here too, so everything is in one place.
 
+![The Ages screen with the Vitality and Storage rows](https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/ages_screen.png)
+
 Armor Category
 --------------
 
@@ -40,6 +42,10 @@ Every Tools age (after Wood) needs **all three** of these:
 | Iron | Copper | 1,000 | 50 | 32 Raw Iron | Iron and Gold Tools |
 | Diamond | Iron | 2,500 | 100 | 12 Raw Diamonds | Diamond Tools |
 | **Netherite** *(new)* | Diamond | 5,000 | 150 | 4 Raw Netherite | Netherite Tools and Spear |
+
+Hover over a Tools age to see what it needs:
+
+![Hovering over the Diamond Tools age](https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/ages_tool_tooltip.png)
 
 Your progress shows on the action bar every 25%, and the **Tool Ages** tab of the progress screen (press **G**) shows exact counts (see
 [Progress Screen](In-Game-Guide)).
@@ -104,6 +110,10 @@ Order & Frames
 Some ages have to be done in order. The frame around an age's icon tells you which:
 
 * A **regular** frame means the age can be completed at any time.
+
+  <img alt="Frames of ages that can be done in any order" src="https://github.com/user-attachments/assets/3d32acb8-54a8-40ad-ad0e-1902feb4e3b8" />
 * A **special** frame means every earlier age in that row must be done first.
+
+  <img alt="Frames of ages that need the earlier ages first" src="https://github.com/user-attachments/assets/39fd359d-1408-47a0-a1e5-b44f864261c2" />
 
 Tools, Armor and Vitality ages always go in order. You can't skip a tier.

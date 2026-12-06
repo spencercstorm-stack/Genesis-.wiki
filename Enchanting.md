@@ -18,11 +18,17 @@ normal.) The screen has:
 * a **turn-in slot** where lapis and amethyst become points;
 * a list in the middle that changes with what's in the item slot.
 
+![The enchanting table with nothing in it](https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/table_empty.png)
+
 ### Enchanting an item
 
 Put in a tool, weapon or armor piece and its enchantments show up in groups. An axe, for example, gets a **Tool**
 section (Efficiency, Fortune, Silk Touch), a **Weapon** section (Sharpness, Smite, Bane of Arthropods) and **General**
 (Unbreaking, Mending).
+
+| A sword | An axe (Tool and Weapon sections) |
+|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/table_sword.png" width="440" alt="A sword in the enchanting table"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/table_axe.png" width="440" alt="An axe in the enchanting table"> |
 
 Each row shows:
 
@@ -53,10 +59,16 @@ Put an **enchanted book** in the item slot:
 * **New enchantment:** press **Learn**. The book is used up and the enchantment goes into your Codex at **level I**.
 * **Already known:** press **Convert** to turn it into **35 Arcane Points**.
 
+| A new book | A book you already know |
+|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/table_book_new.png" width="440" alt="Learning a new enchanted book"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/table_book_known.png" width="440" alt="Converting a known book into points"> |
+
 Books no longer have levels. A book only ever unlocks an enchantment, and higher levels are bought with points.
 Only books teach enchantments; gear you find with enchantments on it doesn't teach you anything.
 
 A pop-up shows the name of every enchantment you unlock while the table is open.
+
+![The New enchantment unlocked pop-up](https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/table_unlocked_popup.png)
 
 Arcane Points
 -------------
@@ -73,6 +85,10 @@ Points are shown at the top right of the table and in the [progress screen](In-G
 | First time a structure chest is opened, big (stronghold library, ancient city, woodland mansion, end city, bastion treasure) | 20 |
 
 Each chest pays once, to whoever opens it first. Mobs don't give points, so there's nothing to farm.
+
+| Turning in lapis | Opening a structure chest |
+|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/table_turn_in.png" width="440" alt="Lapis in the turn-in slot"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/chest_arcane_points.png" width="440" alt="Arcane Points for opening a chest"> |
 
 ### Level costs
 
@@ -103,7 +119,11 @@ as **2**. Shelves don't need a clear line to the table.
 | 70 | V |
 
 The table shows how many shelves you have, a bar, and how many more you need for the next level ("8 more for IV").
-Hover over it for the rules. Bigger libraries also send more runes flying to the table. The count is taken when you open
+Hover over it for the rules. Bigger libraries also send more runes flying to the table.
+
+![The library tooltip](https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/table_library_tooltip.png)
+
+ The count is taken when you open
 the table, so reopen it after building.
 
 Getting started
@@ -114,11 +134,15 @@ Getting started
 The first time you open an enchanting table you get one enchantment **free**. Pick one of **Efficiency, Unbreaking,
 Protection, Sharpness or Power** and it goes into your Codex at level I.
 
+![The Novice gift](https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/table_novice_gift.png)
+
 ### Research
 
 Put a **plain book** in the item slot to research. It uses up the book and some points and gives you a **random basic
 enchantment you don't know yet**. The screen lists all 15 that research can give, with a tick next to the ones you
 already know.
+
+![The research screen](https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/table_research.png)
 
 | Research can give |||
 |---|---|---|
@@ -162,9 +186,13 @@ Other changes
 * **Clerics** no longer sell lapis. That trade becomes 4 glowstone dust for 1 emerald.
 * The **anvil** can't put enchantments onto items. It still renames and repairs.
 
+![The anvil refusing an enchanted book](https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/anvil_blocked.png)
+
 Checking your Codex
 -------------------
 
 The **Arcane Codex** tab of the [progress screen](In-Game-Guide) (press **G**) lists every enchantment you've learned
 and its level, your points, your research progress and how many enchantments are still out there to find. You don't
 need to put an item in the table to see what you know.
+
+![The Arcane Codex tab](https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/guide_arcane_codex.png)

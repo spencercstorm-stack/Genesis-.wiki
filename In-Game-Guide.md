@@ -19,6 +19,12 @@ Tabs
 | Tool Ages | Live progress toward each Tools age: blocks mined, hostile mobs killed and materials collected |
 | Arcane Codex | Your Arcane Points, every enchantment you've learned and its level, research progress, and how many are left to find. See [Enchanting](Enchanting) |
 
+| My Hearts (new world) | My Hearts (every age unlocked) |
+|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/guide_my_hearts_new.png" width="440" alt="My Hearts tab in a new world"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/guide_my_hearts_full.png" width="440" alt="My Hearts tab with 30 hearts"> |
+| **Tool Ages** | **Arcane Codex** |
+| <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/guide_tool_ages.png" width="440" alt="Tool Ages tab"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/guide_arcane_codex.png" width="440" alt="Arcane Codex tab"> |
+
 The **Wiki** button at the top opens this wiki in your browser.
 
 Font

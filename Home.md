@@ -1,6 +1,8 @@
 Welcome to the Genesis Hearts+ wiki!
 ====================================
 
+![A library of bookshelves, a heart in hand and coloured hearts in the health bar](https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/home_banner.png)
+
 Genesis Hearts+ is an add-on for [Genesis](https://modrinth.com/mod/genesis-official) on Minecraft 26.3 (Fabric). It keeps
 everything Genesis does (ages, casts, tiredness, campfire healing) and adds a harder heart system, wearable backpacks,
 tool ages you earn by playing, age-locked gear, an exploration-based enchanting system and an in-game progress screen.

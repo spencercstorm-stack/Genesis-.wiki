@@ -20,6 +20,10 @@ The Voidpack is fire-resistant, like netherite gear.
 Wearing a backpack
 ------------------
 
+| Empty backpack slot | Wearing a backpack |
+|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/inventory_backpack_slot.png" width="340" alt="The backpack slot in the inventory"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/inventory_backpack_worn.png" width="340" alt="A backpack in the backpack slot"> |
+
 * Put a backpack in the backpack slot, or right-click while holding it, to wear it.
 * A backpack can only come off when it's **empty**.
 * Backpacks and shulker boxes can't go inside a backpack.
@@ -37,6 +41,8 @@ When you're wearing a backpack, its slots show up as a panel **beside your inven
 
 The slots are real slots: you can drag items and shift-click between your backpack, your inventory and the open
 container. Packs bigger than 27 slots split onto both sides of the screen (Explorer 18 + 18, Voidpack 27 + 27).
+
+![A backpack panel beside an open chest](https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/backpack_open.png)
 
 The panel has two buttons:
 
@@ -65,3 +71,9 @@ grid won't accept a pack that still has items in it.
 | Voidpack | Netherite Ingot, Eye of Ender, Netherite Ingot | Leather, **Explorer's Pack**, Leather | Crying Obsidian, Gold Block, Crying Obsidian |
 
 `·` is an empty slot. The Voidpack needs no End items, so you can make it before fighting the Ender Dragon.
+
+| Leather Pouch | Satchel | Backpack |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/recipe_backpack_pouch.png" width="300" alt="Leather Pouch recipe"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/recipe_backpack_satchel.png" width="300" alt="Satchel recipe"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/recipe_backpack_backpack.png" width="300" alt="Backpack recipe"> |
+| **Explorer's Pack** | **Voidpack** | |
+| <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/recipe_backpack_explorer.png" width="300" alt="Explorer's Pack recipe"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/recipe_backpack_voidpack.png" width="300" alt="Voidpack recipe"> | |

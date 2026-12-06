@@ -8,6 +8,9 @@ JEI / REI
 
 Shows recipes for the Assembly Table and the Terracotta Cauldron.
 
+<img alt="Assembly Table recipes in JEI" src="https://github.com/user-attachments/assets/7a23a3a2-6f42-4c9b-9cea-b43cbc234a01" />
+<img alt="Terracotta Cauldron recipes in JEI" src="https://github.com/user-attachments/assets/eef01bd5-4bb3-4ea7-8bf3-b696710780c8" />
+
 Item Descriptions
 -----------------
 

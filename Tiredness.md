@@ -9,6 +9,8 @@ up if you go 3 or more days without sleeping.
 
 You can turn the sleep restriction off by setting `genesis:tiredness_rate` to `0` (see [Game Rules](Game-Rules)).
 
+<img width="362" alt="Tiredness shown in the inventory" src="https://github.com/user-attachments/assets/ea35363c-928a-48f7-8c5c-958167282627" />
+
 Straw Beds
 ----------
 

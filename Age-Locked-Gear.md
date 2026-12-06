@@ -16,6 +16,10 @@ What a locked item does
 
 When you try to use a locked item you get a message saying which age it needs.
 
+| A locked pickaxe | A locked chestplate |
+|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/locked_tool.png" width="360" alt="Message: Diamond Age required for Diamond Pickaxe"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/locked_armor.png" width="480" alt="Message: Diamond Age required for Diamond Chestplate"> |
+
 Which age unlocks what
 ----------------------
 

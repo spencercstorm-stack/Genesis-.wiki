@@ -8,6 +8,8 @@ doesn't take an age away, but it **cracks** a heart that you'll need to repair.
 Each group of five hearts has its own colour in the health bar: the first 5 are vanilla red, then Burnished copper,
 Kindled pink, Gemmed aqua, Blazing gold and Echoing deep teal.
 
+![A health bar with red, Burnished, Kindled, Gemmed, Blazing and Echoing hearts](https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/hearts_bar.png)
+
 Unlocking a Vitality age
 ------------------------
 
@@ -18,6 +20,8 @@ Each Vitality age needs three things:
 3. Drinking that tier's **Heart Vessel**, crafted from a rare drop.
 
 If you drink a vessel before you meet the first two, nothing is used up and you'll get a message telling you what's missing.
+
+![The message when a vessel's age is already unlocked](https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/vessel_already_unlocked.png)
 
 A vessel **unlocks** five new hearts, but they start **empty**: they show as hollow hearts outlined in the age's colour,
 and you can't heal into them. Use one of that age's **Heart Crystals** to fill each one, so a whole age costs the vessel
@@ -48,18 +52,19 @@ All shaped crafting-table recipes. `·` is an empty slot.
 | Blazing | Nether Star in the centre, a Blaze Soul on each side |
 | Echoing | 5 Warden Souls and 4 Echo Shards in a checkerboard (souls in the corners and centre) |
 
-```
-Burnished / Kindled / Gemmed / Blazing      Echoing
-  · D ·                                      W E W
-  D X D     D = drop, X = centre item        E W E
-  · D ·                                      W E W
-```
+| Burnished | Kindled | Gemmed |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/recipe_vessel_burnished.png" width="300" alt="Burnished Heart Vessel recipe"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/recipe_vessel_kindled.png" width="300" alt="Kindled Heart Vessel recipe"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/recipe_vessel_gemmed.png" width="300" alt="Gemmed Heart Vessel recipe"> |
+| **Blazing** | **Echoing** | |
+| <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/recipe_vessel_blazing.png" width="300" alt="Blazing Heart Vessel recipe"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/recipe_vessel_echoing.png" width="300" alt="Echoing Heart Vessel recipe"> | |
 
 Cracked hearts
 --------------
 
 When you die, your **highest working heart cracks**. A cracked heart shows grey with a crack in your health bar, outlined
 in its age's colour so you can tell which crystal repairs it. You can't heal into it until it's repaired.
+
+![The My Hearts tab with every group cracked after dying](https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/guide_my_hearts_cracked.png)
 
 * Your first **5 hearts never crack**, so you can't drop below the starting health.
 * You **never lose** a Vitality age.
@@ -82,12 +87,26 @@ filled.
 | 21-25 | Blazing Heart Crystal | Blaze Soul in the centre, 8 Blaze Rods around it |
 | 26-30 | Echoing Heart Crystal | 2 Warden Souls + 1 Echo Shard, any arrangement |
 
+| Burnished | Kindled | Gemmed |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/recipe_crystal_burnished.png" width="300" alt="Burnished Heart Crystal recipe"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/recipe_crystal_kindled.png" width="300" alt="Kindled Heart Crystal recipe"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/recipe_crystal_gemmed.png" width="300" alt="Gemmed Heart Crystal recipe"> |
+| **Blazing** | **Echoing** | |
+| <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/recipe_crystal_blazing.png" width="300" alt="Blazing Heart Crystal recipe"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/recipe_crystal_echoing.png" width="300" alt="Echoing Heart Crystal recipe"> | |
+
+The ritual, start to finish:
+
+| | | |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/crystal_ritual_1.png" width="300" alt="Crystal raised in hand"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/crystal_ritual_2.png" width="300" alt="Crystal spinning"> | <img src="https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/crystal_ritual_3.png" width="300" alt="Crystal flaring as the heart fills"> |
+
 Checking your hearts
 --------------------
 
 * The **My Hearts** tab of the [progress screen](In-Game-Guide) shows every group of hearts in its colour (full, cracked or empty), how many
   crystals each group still needs, and what to do next. Press **G** to open it.
 * Type **`/hearts`** to see the same thing in chat.
+
+![The /hearts summary in chat](https://raw.githubusercontent.com/wiki/spencercstorm-stack/Genesis-/images/hearts_command.png)
 
 Existing worlds
 ---------------
