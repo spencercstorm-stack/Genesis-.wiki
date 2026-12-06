@@ -7,8 +7,7 @@ the wiki.
 Opening it
 ----------
 
-* Press **G** (you can change the key in Controls, under *Genesis Hearts+*), or
-* click the **book button** next to the recipe book in your inventory.
+Press **G**. You can change the key in Controls, under *Genesis Hearts+*.
 
 Tabs
 ----
@@ -18,6 +17,7 @@ Tabs
 | My Hearts | Working and cracked hearts, Vitality ages unlocked, and what to do next |
 | Tool Ages | Live progress toward each Tools age: blocks mined, hostile mobs killed and materials collected |
 | Arcane Codex | Your Arcane Points, every enchantment you've learned and its level, research progress, and how many are left to find. See [Enchanting](Enchanting) |
+| Skills | Your skill points, every ability and blueprint, what each one needs, and buttons to learn them or reset. See [Skills](Skills) |
 
 | My Hearts (new world) | My Hearts (every age unlocked) |
 |---|---|

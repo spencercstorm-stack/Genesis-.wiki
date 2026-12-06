@@ -1,7 +1,7 @@
 Game Rules
 ==========
 
-*From Genesis. Genesis Hearts+ doesn't add game rules yet.*
+*From Genesis. Genesis Hearts+ doesn't add game rules, but it changes one default (below).*
 
 | Game Rule | Default | Type | What it does |
 |---|---|---|---|
@@ -12,3 +12,12 @@ Game Rules
 | `genesis:respawn_resets_tiredness` | `false` | Boolean | Whether dying resets tiredness to 0%. |
 
 Change them with `/gamerule <rule> <value>`.
+
+Changed defaults
+----------------
+
+| Game Rule | Vanilla default | Genesis Hearts+ default | Why |
+|---|---|---|---|
+| `keep_inventory` | `false` | `true` | Cracked hearts are the death penalty, so losing your items as well would be a double penalty. |
+
+This only applies to **new worlds**. You can still turn it off when creating the world or later with `/gamerule`.

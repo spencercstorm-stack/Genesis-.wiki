@@ -5,7 +5,8 @@ Welcome to the Genesis Hearts+ wiki!
 
 Genesis Hearts+ is an add-on for [Genesis](https://modrinth.com/mod/genesis-official) on Minecraft 26.3 (Fabric). It keeps
 everything Genesis does (ages, casts, tiredness, campfire healing) and adds a harder heart system, wearable backpacks,
-tool ages you earn by playing, age-locked gear, an exploration-based enchanting system and an in-game progress screen.
+tool ages you earn by playing, age-locked gear, an exploration-based enchanting system, skills you unlock by exploring
+and an in-game progress screen.
 
 What's different from Genesis
 -----------------------------
@@ -21,7 +22,8 @@ What's different from Genesis
 | Campfires | Vanilla behaviour | Cooked food stays on the fire, and a sneak + right-click menu shows all four slots |
 | Enchanting | Random rolls for XP levels; buy books from librarians | **Learn** enchantments from books you find into an **Arcane Codex**, buy higher levels with **Arcane Points**, then enchant for **free**. Bookshelves set the max level |
 | Recipe book | Unlock recipes by discovering ingredients | **Every recipe** shows from the start |
-| Progress in game | None | A **progress screen** (press **G**) with your hearts, Tool Age progress and Arcane Codex |
+| Skills | None | Find **Insight Scrolls** in structures to learn **abilities** (parry, vein miner, mantle and more) and **blueprints** for new arrows, gear and rare items. See [Skills](Skills) |
+| Progress in game | None | A **progress screen** (press **G**) with your hearts, Tool Age progress, Arcane Codex and Skills |
 
 Table of Contents
 -----------------
@@ -31,6 +33,7 @@ Table of Contents
 * [Age-Locked Gear](Age-Locked-Gear)
 * [Backpacks](Backpacks)
 * [Enchanting](Enchanting)
+* [Skills](Skills)
 * [Items](Items)
 * [Blocks](Blocks)
 * [Campfires](Campfires)

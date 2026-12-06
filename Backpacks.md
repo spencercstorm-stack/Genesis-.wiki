@@ -27,7 +27,7 @@ The backpack slot sits between your armor and the offhand slot:
 * Put a backpack in the backpack slot, or right-click while holding it, to wear it.
 * A backpack can only come off when it's **empty**.
 * Backpacks and shulker boxes can't go inside a backpack.
-* If you die, your worn backpack drops like the rest of your items (unless Keep Inventory is on).
+* If you die, your worn backpack drops like the rest of your items (Keep Inventory is on by default in new worlds, so normally it stays).
 
 Your worn backpack shows on your back, so other players can see which one you have. It hides your cape while you wear it, and it doesn't show if you're wearing an elytra.
 

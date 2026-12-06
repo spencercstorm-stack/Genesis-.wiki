@@ -14,7 +14,7 @@ The materials for Heart Vessels and Heart Crystals. See [Hearts and Vitality](He
 | Vital Shard | 4% from mining Iron Ore (not with Silk Touch) |
 | Heart Gem | 8% from mining Diamond Ore (not with Silk Touch) |
 | Blaze Soul | 5% from killing a Blaze |
-| Warden Soul | 5-8 from every Warden you kill |
+| Warden Soul | 5-8 from every Warden you kill (Wardens also drop 1-3 Echo Shards) |
 
 ### Heart Vessels
 
@@ -46,6 +46,35 @@ Recipes for both are on [Hearts and Vitality](Hearts-and-Vitality#heart-vessel-r
 ### Backpacks
 
 Leather Pouch, Satchel, Backpack, Explorer's Pack and Voidpack. See [Backpacks](Backpacks).
+
+### Skill items
+
+The **Insight Scroll** gives a skill point when you read it. It's found in structure chests and from the first kill of
+each boss.
+
+Blueprints let you craft these once you've learned them: **Torch, Seeker, Ender and Blast Arrows**, the **Sleeping
+Bag**, **Prospector's Pick**, **Pack Magnet**, **Explorer's Compass**, **Recall Token**, **Gemmed Apple** and **Lesser
+Totem**. See [Skills](Skills#blueprints) for what each one does.
+
+### Metal bows and crossbows
+
+A bow and a crossbow for each Tools age. Arrows fired from them hit harder, and they last longer than the wooden ones.
+They take the same enchantments as a normal bow or crossbow.
+
+| Tier | Tools age | Arrow damage | Bow durability | Crossbow durability |
+|---|---|---|---|---|
+| Copper | Copper | 1.1x | 450 | 550 |
+| Iron | Iron | 1.2x | 600 | 700 |
+| Gold | Gold | 1.3x | 800 | 900 |
+| Diamond | Diamond | 1.4x | 1200 | 1400 |
+| Netherite | Netherite | 1.5x | 1600 | 1800 |
+
+* **Bow:** 3 of the tier's ingots (diamonds for Diamond) and 3 string, shaped like a normal bow with the ingots in place
+  of the sticks.
+* **Crossbow:** 3 ingots across the top, then string, a tripwire hook and string, then a stick in the bottom middle.
+* **Netherite:** upgrade the Diamond one at a smithing table with a Netherite Upgrade template and a Netherite Ingot,
+  like other netherite gear. Netherite ones don't burn in fire or lava.
+* You can only use them once you've reached their Tools age.
 
 From Genesis
 ------------

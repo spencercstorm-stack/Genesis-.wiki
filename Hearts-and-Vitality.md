@@ -38,6 +38,10 @@ plus 5 crystals.
 * Ore drops work on normal and deepslate ores, but **not** with Silk Touch, so you can't place the ore back down and
   farm it.
 * Mob drops only happen when a player gets the kill.
+* Wardens also drop **1-3 Echo Shards**, so you can keep making Echoing crystals after you've looted the Ancient Cities.
+* The Gemmed Vessel needs an **Enchanted Golden Apple**, which you can't craft; you have to find one. They're a bit more
+  common than normal in dungeons, mineshafts, desert pyramids, ruined portals, woodland mansions and Ancient Cities.
+  You can craft with one before the Wither age; that age only locks eating it.
 
 Heart Vessel recipes
 --------------------
@@ -68,6 +72,7 @@ in its age's colour so you can tell which crystal repairs it. You can't heal int
 
 * Your first **5 hearts never crack**, so you can't drop below the starting health.
 * You **never lose** a Vitality age.
+* New worlds start with **Keep Inventory on**, since cracked hearts are the death penalty. You can still turn it off.
 
 Filling and repairing hearts with Heart Crystals
 ------------------------------------------------

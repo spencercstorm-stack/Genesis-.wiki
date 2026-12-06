@@ -23,9 +23,9 @@ When you try to use a locked item you get a message saying which age it needs.
 Which age unlocks what
 ----------------------
 
-* **Tools and weapons** follow the [Tools ages](Ages#tools-category): Stone, Copper, Iron (also Gold), Diamond and
-  Netherite.
-* **Armor** follows the [Armor ages](Ages#armor-category): Copper, Iron, Diamond and Netherite.
+* **Tools and weapons** follow the [Tools ages](Ages#tools-category): Stone, Copper, Iron, Gold, Diamond and
+  Netherite. That includes the metal bows and crossbows.
+* **Armor** follows the [Armor ages](Ages#armor-category): Copper, Iron, Gold, Diamond and Netherite.
 
 Netherite armor has its own age: kill a Piglin Brute while wearing a full set of diamond armor.
 
