@@ -4,8 +4,8 @@ Skills
 Skills are new abilities and new things to craft that you unlock with **skill points**. You only get points by
 exploring, never from XP, so the way to get stronger is to go out and find things.
 
-There are **68 points** worth of skills in total, and a player won't find enough scrolls for all of them, so pick the
-ones that fit how you play. You can reset them later.
+There are **68 points** worth of skills in total. Early on you'll have to choose, so pick the ones that fit how you
+play; someone who explores a lot can eventually learn them all. You can reset them later.
 
 Open the **Skills** tab of the [Progress Screen](In-Game-Guide) (press **G**). It has two pages:
 
@@ -21,14 +21,19 @@ Getting points
 
 Every point comes from an **Insight Scroll**. Right-click one to read it and get **1 point**. They stack to 16.
 
-Scrolls are found in structure chests. The bigger the structure, the better the chance:
+Scrolls are found in structure chests. The chance is for each chest, so places with lots of chests (mineshafts,
+mansions, Ancient Cities, End cities, bastions) give the most per visit even when the chance per chest is lower:
 
 | Chance | Chests |
 |---|---|
-| 5% | Dungeons, mineshafts, shipwrecks, ruined portals, ocean ruins, igloos, pillager outposts, and village cartographer, temple, weaponsmith and toolsmith chests |
-| 15% | Desert and jungle temples, buried treasure, Nether fortresses, bastions (not the treasure room), stronghold corridors and crossings, trial chamber vaults, and the Ancient City ice box |
-| 35% | Woodland mansions, Ancient Cities, End cities, bastion treasure rooms and stronghold libraries |
-| 50% | Ominous trial chamber vaults |
+| 10% | Every village chest |
+| 15% | Mineshafts, abandoned camps (the normal chest), bastions (not the treasure room) and trial chamber vaults |
+| 20% | Dungeons, shipwrecks, ruined portals, ocean ruins, and stronghold corridors and crossings |
+| 25% | Desert temples and Nether fortresses |
+| 35% | Jungle temples, buried treasure, igloos, woodland mansions, Ancient Cities and their ice box, and End cities |
+| 40% | The hidden chest at an abandoned camp |
+| 45% | Pillager outposts and bastion treasure rooms |
+| 50% | Stronghold libraries and ominous trial chamber vaults |
 
 Scrolls never come from fishing, bartering, villager trades or mob drops.
 
